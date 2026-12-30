@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["IRI", "IPI", "IFI"],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "P": "minecraft:piston",
+    "F": "minecraft:furnace"
+  },
+  "result": { "id": "garasiku:engine", "count": 1 }
+}

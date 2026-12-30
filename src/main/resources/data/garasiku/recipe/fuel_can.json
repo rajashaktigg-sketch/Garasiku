@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" N ", "ICI", " I "],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:coal_block"
+  },
+  "result": { "id": "garasiku:fuel_can", "count": 1 }
+}

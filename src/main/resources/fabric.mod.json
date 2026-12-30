@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "garasiku",
+  "version": "${version}",
+  "name": "Garasiku",
+  "description": "Kendaraan yang bisa dikendarai. Kode dan aset original.",
+  "authors": ["Pembuat Garasiku"],
+  "license": "MIT",
+  "icon": "assets/garasiku/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["id.garasiku.Garasiku"],
+    "client": ["id.garasiku.client.GarasikuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

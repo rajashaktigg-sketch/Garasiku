@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["WBW", " E ", "W W"],
+  "key": {
+    "W": "garasiku:wheel",
+    "B": "garasiku:truck_body",
+    "E": "garasiku:engine"
+  },
+  "result": { "id": "garasiku:pickup_truck", "count": 1 }
+}
