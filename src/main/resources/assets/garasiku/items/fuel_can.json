@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "garasiku:item/fuel_can"
-  }
+ "model": {
+  "type": "minecraft:model",
+  "model": "garasiku:block/fuel_can"
+ }
 }

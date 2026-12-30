@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "garasiku:item/repair_kit"
-  }
+ "model": {
+  "type": "minecraft:model",
+  "model": "garasiku:block/repair_kit"
+ }
 }

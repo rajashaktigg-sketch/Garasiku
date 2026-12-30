@@ -1,6 +1,6 @@
 {
-  "model": {
-    "type": "minecraft:model",
-    "model": "garasiku:item/truck_body"
-  }
+ "model": {
+  "type": "minecraft:model",
+  "model": "garasiku:block/truck_body"
+ }
 }
