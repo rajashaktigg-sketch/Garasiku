@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "Garasiku",
   "description": "Kendaraan yang bisa dikendarai. Kode dan aset original.",
-  "authors": ["Pembuat Garasiku"],
+  "authors": ["RAJASHAKTI16"],
   "license": "MIT",
   "icon": "assets/garasiku/icon.png",
   "environment": "*",
