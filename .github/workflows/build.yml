@@ -19,11 +19,12 @@ jobs:
         with:
           gradle-version: '9.2.1'
 
-      - name: Update 1.2.0
+      - name: Update
         run: |
           bash update2.sh
           grep -q SELESAI-PENUH update2b.sh
           bash update2b.sh
+          bash update3.sh
 
       - name: Build
         run: gradle build --no-daemon --stacktrace
