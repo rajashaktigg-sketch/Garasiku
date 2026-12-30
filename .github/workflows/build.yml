@@ -25,6 +25,10 @@ jobs:
           grep -q SELESAI-PENUH update2b.sh
           bash update2b.sh
           bash update3.sh
+          for f in patches/*.sh; do
+            grep -q SELESAI-PENUH "$f"
+            bash "$f"
+          done
 
       - name: Build
         run: gradle build --no-daemon --stacktrace
