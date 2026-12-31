@@ -41,4 +41,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           VER=$(grep '^mod_version=' gradle.properties | cut -d= -f2)
-          gh release create "v$VER-$GITHUB_RUN_NUMBER" "build/libs/garasiku-$VER.jar" --title "Garasiku $VER" --notes "Minecraft 1.21.11 Fabric, butuh Fabric API"
+          JAR=$(ls build/libs/*.jar | grep -v sources | head -1)
+          cp "$JAR" "my-vehicles-$VER.jar"
+          gh release create "v$VER-$GITHUB_RUN_NUMBER" "my-vehicles-$VER.jar" --title "My Vehicles $VER" --notes "Minecraft 1.21.11 Fabric. Requires Fabric API."
