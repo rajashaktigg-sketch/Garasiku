@@ -28,7 +28,7 @@ jobs:
           grep -q SELESAI-PENUH update2b.sh
           bash update2b.sh
           bash update3.sh
-          for f in patches/*.sh; do
+          for f in $(ls patches/*.sh | sort -V); do
             grep -q SELESAI-PENUH "$f"
             bash "$f"
           done
