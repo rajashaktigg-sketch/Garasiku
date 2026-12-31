@@ -1,0 +1,37 @@
+name: Music Test
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - musictest.sh
+      - .github/workflows/musictest.yml
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.2.1'
+      - name: Generate test mod
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash musictest.sh
+      - name: Build
+        run: cd musictest && gradle build --no-daemon --stacktrace
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          JAR=$(ls musictest/build/libs/*.jar | grep -v sources | head -1)
+          cp "$JAR" music-test.jar
+          gh release create "musictest-$GITHUB_RUN_NUMBER" music-test.jar --prerelease --title "Music Test $GITHUB_RUN_NUMBER" --notes "Experimental. Not for distribution."
