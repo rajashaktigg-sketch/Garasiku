@@ -33,4 +33,3 @@ jobs:
           JAR=$(ls lyricsync/build/libs/*.jar | grep -v sources | head -1)
           cp "$JAR" lyric-sync.jar
           gh release create "lyricsync-$GITHUB_RUN_NUMBER" lyric-sync.jar --latest=false --title "Lyric Sync $GITHUB_RUN_NUMBER" --notes "Minecraft 1.21.11 Fabric. Requires Fabric API."
-concurrency: 
